@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="108" height="108">
+  <title>s2nha</title>
+  <g transform="translate(4 4) scale(1)"><g transform="translate(50 50) skewX(-5) translate(-50 -50)">
+
+  <defs>
+    <linearGradient id="foot" x1="47" y1="73" x2="96" y2="90" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#030D64"/><stop offset=".16" stop-color="#0517A3"/><stop offset=".46" stop-color="#0D35FC"/><stop offset=".85" stop-color="#2786FF"/><stop offset="1" stop-color="#7CCFFF"/>
+    </linearGradient>
+    <linearGradient id="lift" x1="77" y1="73" x2="77" y2="92" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8DDAFF" stop-opacity=".48"/><stop offset=".44" stop-color="#3578FF" stop-opacity="0"/><stop offset="1" stop-color="#0006BA" stop-opacity=".64"/>
+    </linearGradient>
+    <linearGradient id="arch" x1="47" y1="20" x2="95" y2="52" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#153BFF"/><stop offset=".18" stop-color="#5DB5FF"/><stop offset=".41" stop-color="#2546FF"/><stop offset=".7" stop-color="#0E2EC1"/><stop offset="1" stop-color="#0523B8"/>
+    </linearGradient>
+    <linearGradient id="diagonal" x1="52" y1="83" x2="90" y2="27" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#020848"/><stop offset=".26" stop-color="#1531CB"/><stop offset=".49" stop-color="#0633FB"/><stop offset=".74" stop-color="#51B5FF"/><stop offset="1" stop-color="#1837C9"/>
+    </linearGradient>
+    <linearGradient id="left" x1="7" y1="42" x2="52" y2="13" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#030A77"/><stop offset=".25" stop-color="#0835F6"/><stop offset=".49" stop-color="#75CEFF"/><stop offset=".75" stop-color="#164BFF"/><stop offset="1" stop-color="#152DAE"/>
+    </linearGradient>
+    <linearGradient id="curl" x1="15" y1="25" x2="43" y2="76" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0E22AE"/><stop offset=".26" stop-color="#1A38DE"/><stop offset=".55" stop-color="#143BFF"/><stop offset=".78" stop-color="#4CA4FF"/><stop offset="1" stop-color="#244BE4"/>
+    </linearGradient>
+    <linearGradient id="turn" x1="6" y1="80" x2="54" y2="60" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1C54FF"/><stop offset=".21" stop-color="#5AB1FF"/><stop offset=".47" stop-color="#133DFF"/><stop offset=".74" stop-color="#081CBF"/><stop offset="1" stop-color="#020D8B"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="13" y1="18" x2="93" y2="80" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#95E2FF"/><stop offset=".25" stop-color="#669CFF"/><stop offset=".58" stop-color="#C3F8FF"/><stop offset=".94" stop-color="#1655FF"/>
+    </linearGradient>
+    <path id="base" d="M39 84L61 65Q64 74 72 74H99L93 91H60Q46 91 39 84Z"/>
+    <radialGradient id="shade" cx="57" cy="71" r="24" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00072c"/><stop offset=".52" stop-color="#010a56" stop-opacity=".62"/><stop offset="1" stop-color="#04117f" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <use href="#base" fill="url(#foot)"/>
+  <use href="#base" fill="url(#lift)"/>
+  <use href="#base" fill="url(#shade)"/>
+  <path fill="url(#arch)" d="M48 25L54 14Q61 6 71 6C88 6 99 18 99 33C99 47 90 56 79 64L47 87.8L44 66L72 45C79 40 81 36 81 32C81 26.4 76.4 22.2 70.5 22.2C63.3 22.2 58 28.9 51.8 37.8Z"/>
+  <path fill="url(#diagonal)" d="M51 61L72 45C88 33 88 16 74 6.15C89 7.4 99 19 99 33C99 47 90 56 79 64L47 87.8L44 66Z"/>
+  <path fill="url(#left)" d="M51.8 37.8C43 26.5 40.4 22.4 33 22.4C27.3 22.4 22.9 26.4 22.9 31.7C22.9 37.2 27.4 39.4 35.6 41.5L27.5 55.2C13 51 5.8 45.4 5.8 33.3C5.8 17.5 18.7 6 33.5 6Q45 6 52.5 14.4Q60.2 6 71 6C57 7.6 51 22.7 51.8 37.8Z"/>
+  <path fill="url(#turn)" d="M1 62L18.8 60C19 68.6 23.8 74.9 31.2 74.9C37.6 74.9 42.1 71 42.1 65.8C42.1 62 37 59.2 32 55L38 47L46 47C55 51 60 57 59 70C56 81 43.9 92 29.9 92C11 92 1 78.3 1 62Z"/>
+  <path fill="url(#curl)" d="M5.8 33.3C5.8 17.5 18.7 6 33.5 6C22 8.1 13 15.9 13 25.8C13 34.9 22.6 38.1 35.6 41.5C54.7 46.4 62.7 57.8 61 70C59 82.8 43.9 92 29.9 92C44 91.6 53 73.5 39 61.9C36.5 59.7 33.2 58 27.5 56.2C13 52 5.8 45.4 5.8 33.3Z"/>
+  <path fill="url(#edge)" d="M13 25.8C13 34.9 22.6 38.1 35.6 41.5C54.7 46.4 62.7 57.8 61 70C61.5 58 53.7 46.9 35.4 42.3C22.1 38.8 12.7 34.8 13 25.8ZM51.8 37.8C51 22.7 57 7.6 71 6C57.9 8.7 52.3 22.6 51.8 37.8ZM72 45C88 33 88 16 74 6.15C88.9 15.7 89.1 33.6 72 45ZM38 61.1C52.4 73.3 44.8 91 29.9 92C44 91.6 53 73.5 39 61.9Z"/>
+
+</g></g>
+</svg>
