@@ -9,7 +9,7 @@ self.onmessage = ({ data: { module, count, previewCount } }) => {
     self.postMessage({ key, data }, [data.buffer]);
   }
   wasm.trace();
-  send("lens", wasm.optics(), 513 * 153);
+  send("lens", wasm.optics(), 769 * 209);
   wasm.hydrogen(previewCount, 4);
   send("preview", wasm.points(), previewCount * 4);
   for (const state of [2, 0, 1, 3, 4]) {
