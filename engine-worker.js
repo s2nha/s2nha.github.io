@@ -12,7 +12,7 @@ self.onmessage = ({ data: { module, count, previewCount } }) => {
   send("lens", wasm.optics(), 769 * 209);
   wasm.hydrogen(previewCount, 4);
   send("preview", wasm.points(), previewCount * 4);
-  for (const state of [2, 0, 1, 3, 4]) {
+  for (const state of [2, 0, 1, 3, 4, 5]) {
     wasm.hydrogen(count, state);
     send(state, wasm.points(), count * 4);
   }
