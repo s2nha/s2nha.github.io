@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+ <defs>
+  <radialGradient id="a" cx=".32" cy=".22" r=".8"><stop stop-color="#fff"/><stop offset=".27" stop-color="#92c6ff"/><stop offset=".49" stop-color="#377efa"/><stop offset=".88" stop-color="#102e8e"/><stop offset="1" stop-color="#629bfe"/></radialGradient>
+  <radialGradient id="b" cx=".32" cy=".22" r=".8"><stop stop-color="#fff"/><stop offset=".26" stop-color="#e7efff"/><stop offset=".59" stop-color="#a2b5d2"/><stop offset=".91" stop-color="#425576"/><stop offset="1" stop-color="#b2c6e0"/></radialGradient>
+ </defs>
+ <rect width="400" height="250" fill="#edf2fa"/>
+ <g fill="none" stroke="#adbcd7" stroke-width="1.3"><ellipse cx="186" cy="193" rx="149" ry="37"/><ellipse cx="186" cy="193" rx="94" ry="23"/><path d="M186 15v207" stroke-dasharray="5 5"/></g>
+ <path d="M52 151Q214 273 298 150" fill="none" stroke="#366eee" stroke-width="3"/>
+ <path stroke="#435679" stroke-width="5" d="M186 22l-47 65 81 47 78 16" fill="none"/>
+ <circle cx="186" cy="22" r="8" fill="#35415b"/><circle cx="139" cy="87" r="22" fill="url(#b)"/><circle cx="220" cy="134" r="22" fill="url(#b)"/><circle cx="298" cy="150" r="31" fill="url(#a)"/>
+</svg>
