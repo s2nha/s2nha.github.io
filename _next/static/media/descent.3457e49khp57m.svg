@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" fill="none">
+  <defs>
+    <radialGradient id="bg" cx=".1" cy=".95" r="1.12"><stop stop-color="#274cad"/><stop offset=".6" stop-color="#2b2165"/><stop offset="1" stop-color="#111432"/></radialGradient>
+    <radialGradient id="ball" cx=".32" cy=".23" r=".8"><stop stop-color="white"/><stop offset=".35" stop-color="#83f9ff"/><stop offset=".86" stop-color="#0e64ef"/><stop offset="1" stop-color="#64aaff"/></radialGradient>
+    <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path stroke="#bec5ff" d="M0 25V0H25" opacity=".28"/></pattern>
+    <linearGradient id="line"><stop stop-color="#7494fa"/><stop offset=".55" stop-color="#79f9ff"/><stop offset="1" stop-color="white"/></linearGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h400v250H0z"/><path fill="url(#grid)" d="M0 0h400v250H0z"/>
+  <path stroke="#e3c4ff" stroke-width="2" stroke-dasharray="8 7" d="M54 32L360 145"/>
+  <path stroke="url(#line)" stroke-width="4" d="M54 32C54 121 153 197 246 186Q309 181 360 145"/>
+  <circle cx="246" cy="109" r="77" stroke="white" stroke-dasharray="5 4" stroke-width="1.6" opacity=".5"/>
+  <path stroke="white" d="M246 109v77M54 186H360" opacity=".4" stroke-width="1.5"/>
+  <circle fill="white" cx="54" cy="32" r="6"/><circle fill="white" cx="360" cy="145" r="6"/>
+  <circle fill="url(#ball)" cx="246" cy="186" r="19"/><circle fill="#b596ff" cx="145" cy="66" r="10"/>
+</svg>

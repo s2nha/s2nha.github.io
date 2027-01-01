@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" fill="none">
+  <defs>
+    <radialGradient id="bg" cx=".8" cy="1" r="1.1"><stop stop-color="#2347b8"/><stop offset=".7" stop-color="#101944"/><stop offset="1" stop-color="#0c1233"/></radialGradient>
+    <linearGradient id="wave"><stop stop-color="#2f80ff"/><stop offset=".3" stop-color="#5bf4ff"/><stop offset=".57" stop-color="#e2eaff"/><stop offset=".8" stop-color="#9986ff"/><stop offset="1" stop-color="#aa73ff"/></linearGradient>
+    <path id="s" d="M-110 100 C-50 100 -45 162 15 162 S80 45 140 45 S200 192 260 192 S320 52 380 52 S435 120 495 120" stroke="url(#wave)" stroke-width="3"/>
+    <g id="bundle"><use href="#s"/><use href="#s" transform="translate(2.8 4)"/><use href="#s" transform="translate(5.6 8)"/><use href="#s" transform="translate(8.4 12)"/></g>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h400v250H0z"/>
+  <g transform="rotate(-13 200 125) translate(-22 -28)">
+    <use href="#bundle"/><use href="#bundle" transform="translate(11 16)" opacity=".8"/>
+    <use href="#bundle" transform="translate(22 32)" opacity=".6"/><use href="#bundle" transform="translate(33 48)" opacity=".45"/>
+    <use href="#bundle" transform="translate(44 64)" opacity=".26"/><use href="#bundle" transform="translate(55 80)" opacity=".12"/>
+    <use href="#s" stroke-width="4"/>
+  </g>
+</svg>
